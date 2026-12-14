@@ -63,6 +63,7 @@ Bridge Warden serves its UI on loopback only. The engine is C# built from framew
 - [Project README](README.md) and [presenter script](docs/demo-script.md)
 - [Plan](docs/plan.md) · [Disclosure](docs/disclosure.md) · [Friction log](docs/friction-log.md)
 - Developer guide: [DEVELOPING.md](DEVELOPING.md)
+- Workspace rules for people and AI agents: [AGENTS.md](AGENTS.md) (the Fleet look is mandatory) · [Event rules](docs/event-rules.md) · [Judging criteria](docs/judging-criteria.md) · [Style guide](docs/design/style-guide.md)
 
 Tests run in CI on Windows PowerShell 5.1: `Invoke-Pester src\tests` (Pester 5).
 
